@@ -1,0 +1,88 @@
+/* Fuente kawaii */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffafb;
+}
+
+/* NAV KAWAII */
+.kawai-nav {
+    background: #ffb7d5;
+    padding: 1rem;
+    border-bottom: 4px solid #d7b4f3;
+}
+
+.kawai-link {
+    font-weight: 600;
+    color: white !important;
+    padding: 8px 15px;
+}
+
+.kawai-link:hover {
+    background: #d7b4f3;
+    border-radius: 20px;
+    color: #fff !important;
+}
+
+/* HERO */
+.titulo-kawaii {
+    font-family: 'Fredoka One', cursive;
+    color: #ff7fbf;
+    font-size: 2.3rem;
+}
+
+.subtitulo-kawaii {
+    color: #d7b4f3;
+    font-size: 1.3rem;
+}
+
+.shadow-kawaii {
+    box-shadow: 0px 0px 15px #ffb7d5;
+    width: 250px;
+}
+
+/* SECCIONES OSCURAS KAWAII */
+.kawai-section {
+    background: #ffb7d5;
+    color: white;
+    padding: 50px 20px;
+}
+
+.titulo-kawaii-blanco {
+    font-family: "Fredoka One";
+    text-align: center;
+    font-size: 2.1rem;
+}
+
+.texto-kawaii-blanco {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* SECCION CLARA */
+.kawai-section-light {
+    background: #fff0f6;
+    padding: 60px 20px;
+}
+
+/* PROYECTOS */
+.kawai-card img {
+    border-radius: 20px;
+    box-shadow: 0px 0px 12px #ffcdea;
+    transition: transform 0.3s ease;
+}
+
+.kawai-card img:hover {
+    transform: scale(1.05);
+}
+
+.kawai-overlay {
+    background: rgba(255, 183, 213, 0.75);
+    border-radius: 20px;
+    padding: 20px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.kawai-card:hover .kawai-overlay {
+    opacity: 1;
+}
